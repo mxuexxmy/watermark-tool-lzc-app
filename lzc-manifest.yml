@@ -1,0 +1,12 @@
+lzc-sdk-version: 0.1
+name: 水印宝
+package: xyz.mxue.watermarktool
+version: 0.0.1
+description:
+license: https://github.com/chilohwei/watermark-tool/tree/main?tab=MIT-1-ov-file#readme
+homepage: https://github.com/chilohwei/watermark-tool
+author: chilohwei
+application:
+  subdomain: watermarktool
+  routes:
+    - /=file:///lzcapp/pkg/content/index.html
